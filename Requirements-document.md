@@ -1,3 +1,5 @@
+# User Requirements
+
 1. 
 * A search bar that quickly shows a list of contacts in database. 
 * The names that show up should be filtered by the letters being typed. 
